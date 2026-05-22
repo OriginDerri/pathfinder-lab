@@ -1,0 +1,3 @@
+# No third-party dependencies.
+# This project uses Python's standard tkinter GUI library.
+
